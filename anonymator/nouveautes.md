@@ -15,6 +15,10 @@ l'affiche pas. À la release, renommer ce titre en « vX.Y.Z — AAAA-MM-JJ »
 L'écran affiche les 5 dernières versions jusqu'à celle de l'exe.
 -->
 
+## À venir
+
+- Les termes « Ne jamais masquer » proposés par défaut (« client », « fournisseur »…) sont de nouveau présents dans les règles de l'application installée.
+
 ## v0.13.0 — 2026-12-06
 
 - Beaucoup moins de fausses alertes : les pronoms et les fonctions (« Il », « Rédacteur », « le chef de plaine »), les titres comme « Table des matières », les noms de fichiers et les lignes de sommaire ne sont plus pris pour des personnes ou des mots de passe.
