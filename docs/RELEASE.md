@@ -139,6 +139,11 @@ apps » refuse au Terminal toute modification d'une application déjà rangée d
 issue serait d'accorder cette autorisation au Terminal, ce qu'on ne veut pas
 demander à une utilisatrice. Constaté sur macOS 27.2.1 avec la v0.13.0.
 
+Si le dossier décompressé porte un autre nom (`… 2` après un second
+téléchargement, ou zip emballé dans l'artefact d'Actions), la commande répond
+`No such file` : la notice dit alors de glisser l'app dans le Terminal pour
+obtenir le bon chemin.
+
 Cette notice est générée, pas recopiée : le nom de produit vient de
 `product_name()` et la taille du modèle de `MODEL_DOWNLOAD_SIZE`
 (`anonymator/core/model_status.py`), pour qu'elle ne puisse pas diverger du code.

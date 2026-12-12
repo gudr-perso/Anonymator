@@ -103,9 +103,12 @@ Pour l'autoriser, AVANT de ranger l'application dans Applications :
 
      (rien ne s'affiche : c'est normal, cela signifie que tout s'est bien passe)
 
-     Si le dossier est ailleurs : tapez « xattr -dr com.apple.quarantine »
-     suivi d'un espace, glissez $exe.app dans la fenetre du Terminal (le
-     chemin s'ecrit tout seul), puis appuyez sur Entree.
+     Si le Terminal repond « No such file », le dossier porte un autre nom
+     (par exemple, apres un second telechargement :
+     « $stem 2 »)
+     ou se trouve ailleurs : tapez « xattr -dr com.apple.quarantine » suivi d'un espace,
+     glissez $exe.app dans la fenetre du Terminal (le chemin s'ecrit tout
+     seul), puis appuyez sur Entree.
 
   4. Glissez ensuite $exe.app dans votre dossier Applications.
 
