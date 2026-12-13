@@ -15,10 +15,11 @@ l'affiche pas. À la release, renommer ce titre en « vX.Y.Z — AAAA-MM-JJ »
 L'écran affiche les 5 dernières versions jusqu'à celle de l'exe.
 -->
 
-## À venir
+## v0.13.1 — 2026-12-13
 
 - Mac : le téléchargement du modèle d'analyse n'ouvre plus une seconde fenêtre de l'application.
 - Les termes « Ne jamais masquer » proposés par défaut (« client », « fournisseur »…) sont de nouveau présents dans les règles de l'application installée.
+- Mac : la notice jointe explique comment ouvrir l'application la première fois, et quoi faire si le Terminal répond « No such file ».
 
 ## v0.13.0 — 2026-12-06
 
