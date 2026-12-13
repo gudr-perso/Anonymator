@@ -1,4 +1,5 @@
 import json
+import logging
 from pathlib import Path
 from anonymator.textnorm import normalize
 from anonymator.user_rules import UserRules, keep_term_rule
@@ -11,6 +12,8 @@ _TYPE_TO_NER_LABEL = {
 }
 _DEFAULT_PATH = Path(__file__).parent / "config" / "entities.json"
 _STOPLIST_PATH = Path(__file__).parent / "config" / "ner_stoplist.json"
+
+_log = logging.getLogger(__name__)
 
 
 class Referential:
@@ -55,6 +58,12 @@ class Referential:
         stoplist: list[str] = []
         if _STOPLIST_PATH.exists():
             stoplist = json.loads(_STOPLIST_PATH.read_text(encoding="utf-8"))
+        else:
+            _log.warning(
+                "liste « Ne jamais masquer » par défaut introuvable : %s ; "
+                "les règles ne seront pas préremplies",
+                _STOPLIST_PATH,
+            )
         return cls(data["entities"], overrides=overrides, stoplist=stoplist)
 
     def codes(self) -> list[str]:

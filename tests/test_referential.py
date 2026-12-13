@@ -144,3 +144,26 @@ def test_city_is_a_ner_type_active_by_default():
     assert ref.tag_for("CITY") == "[VILLE]"
     off = Referential.load_default(overrides={"CITY": False})
     assert "ville" not in off.active_ner_labels()
+
+
+def test_missing_stoplist_logs_warning(monkeypatch, tmp_path, caplog):
+    import logging
+
+    from anonymator import referential
+
+    absent = tmp_path / "absent" / "ner_stoplist.json"
+    monkeypatch.setattr(referential, "_STOPLIST_PATH", absent)
+    with caplog.at_level(logging.WARNING, logger="anonymator.referential"):
+        ref = Referential.load_default()
+    assert isinstance(ref, Referential)
+    assert not ref.ner_stoplist()
+    warnings = [r for r in caplog.records if r.levelno == logging.WARNING]
+    assert len(warnings) == 1
+    assert str(absent) in warnings[0].getMessage()
+
+
+def test_present_stoplist_logs_no_warning(caplog):
+    import logging
+    with caplog.at_level(logging.WARNING, logger="anonymator.referential"):
+        Referential.load_default()
+    assert not [r for r in caplog.records if r.levelno >= logging.WARNING]

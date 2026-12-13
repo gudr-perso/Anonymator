@@ -18,6 +18,7 @@ L'écran affiche les 5 dernières versions jusqu'à celle de l'exe.
 ## À venir
 
 - Mac : le téléchargement du modèle d'analyse n'ouvre plus une seconde fenêtre de l'application.
+- Les termes « Ne jamais masquer » proposés par défaut (« client », « fournisseur »…) sont de nouveau présents dans les règles de l'application installée.
 
 ## v0.13.0 — 2026-12-06
 
