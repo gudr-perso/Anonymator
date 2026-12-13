@@ -174,6 +174,21 @@ pile du relevé v0.8.0 (plus `rapidocr` 3.9.2) :
 `.venv/Scripts/python -m pip install -r requirements.txt -c constraints.txt`.
 Sans lui, PySide6/shiboken6 6.12 est tiré et la suite de tests plante au hasard.
 
+## v0.13.1 — 2026-12-13
+
+Correctif, issu du test macOS de la `v0.13.0` (issue #34). Texte utilisateur dans
+`anonymator/nouveautes.md` ; détail dans chaque PR.
+
+- **macOS, seconde fenêtre** (PR #36) : `multiprocessing.freeze_support()` dans les
+  points d'entrée ; le téléchargement du modèle ne relance plus l'application, et le
+  `resource_tracker` se termine avec elle.
+- **Stoplist « Ne jamais masquer »** (PR #37, #40) : `anonymator/config/ner_stoplist.json`
+  est embarqué par le `.spec` ; absent, un avertissement est écrit au journal.
+- **Notice macOS** (PR #35, #38) : lever la quarantaine avant de ranger l'app dans
+  Applications ; cas `No such file` (glisser l'app dans le Terminal).
+
+**Composants embarqués** : à relever au build (`pip list --format=freeze`).
+
 ## v0.13.0 — 2026-12-06
 
 Version mineure : **détection plus juste**, et nom du fichier produit masqué.
