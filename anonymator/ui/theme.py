@@ -87,6 +87,13 @@ QPushButton#accent {{ background: {accent}; color: white; border: none;
                      border-radius: 8px; padding: 6px 12px; font-weight: 600; }}
 QPushButton#accent:hover {{ background: {accent_hover}; }}
 QPushButton#ghost {{ background: transparent; color: {action}; border: none; padding: 8px 14px; }}
+/* Boutons secondaires posés directement sur la grille (hors carte blanche) :
+   fond plein et bordure pour qu'ils se lisent comme des boutons, pas des liens.
+   Même hauteur que #primary pour s'aligner avec les boutons voisins. */
+QPushButton#onGrid {{ background: {surface}; color: {action}; border: 1px solid {border};
+                     border-radius: 8px; padding: 10px 18px; font-weight: 600; }}
+QPushButton#onGrid:hover {{ background: {surface_alt}; border-color: {action}; }}
+QPushButton#onGrid:disabled {{ color: {text_muted}; }}
 /* Boutons de la barre d'action (écrans Fichier & PDF) — aplats pleins charte */
 QPushButton#navHome {{ background: {accent}; color: white; border: none;
                       border-radius: 8px; padding: 10px 18px; font-weight: 600; }}

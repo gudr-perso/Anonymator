@@ -93,3 +93,10 @@ def test_banner_install_calls_request_model(qtbot):
         qtbot.addWidget(s)
         s.banner.btn.click()
     assert called == [True]
+
+
+def test_boutons_copier_exporter_ressemblent_a_des_boutons(qtbot):
+    """Copier / Exporter sont posés sur la grille : style #onGrid, pas #ghost."""
+    s = _screen(); qtbot.addWidget(s)
+    assert s.btn_copy.objectName() == "onGrid"
+    assert s.btn_export.objectName() == "onGrid"

@@ -104,3 +104,14 @@ def test_pageinfo_uses_hero_text_readable_on_grid():
     from anonymator.ui.theme import build_qss
     assert "QLabel#pageInfo { color: #FFFFFF" in build_qss("cap")
     assert "QLabel#pageInfo { color: #10331F" in build_qss("cuma")
+
+
+def test_qss_bouton_sur_grille_a_une_bordure():
+    """Les boutons secondaires posés sur la grille (#onGrid) doivent ressembler
+    à des boutons : fond plein et bordure, pas un simple lien."""
+    for key in THEMES:
+        qss = build_qss(key)
+        assert "QPushButton#onGrid" in qss
+        regle = qss.split("QPushButton#onGrid {", 1)[1].split("}", 1)[0]
+        assert "border: 1px solid" in regle
+        assert THEMES[key]["surface"] in regle

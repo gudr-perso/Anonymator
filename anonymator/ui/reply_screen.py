@@ -48,7 +48,7 @@ class ReplyScreen(QWidget):
             f"color: {color('hero_text')}; font-weight: 600;")
         src_row.addWidget(self.source_label); src_row.addStretch()
         self.btn_back = QPushButton("Revenir au document")
-        self.btn_back.setObjectName("ghost")
+        self.btn_back.setObjectName("onGrid")
         self.btn_back.clicked.connect(self._back)
         src_row.addWidget(self.btn_back)
         content.addLayout(src_row)
@@ -85,11 +85,11 @@ class ReplyScreen(QWidget):
         content.addWidget(out_card, 1)
 
         actions = QHBoxLayout(); actions.addStretch()
-        self.btn_clear = QPushButton("Vider la réponse"); self.btn_clear.setObjectName("ghost")
+        self.btn_clear = QPushButton("Vider la réponse"); self.btn_clear.setObjectName("onGrid")
         self.btn_clear.clicked.connect(self.clear)
-        self.btn_copy = QPushButton("Copier"); self.btn_copy.setObjectName("ghost")
+        self.btn_copy = QPushButton("Copier"); self.btn_copy.setObjectName("onGrid")
         self.btn_copy.clicked.connect(self._copy)
-        self.btn_export = QPushButton("Exporter .txt"); self.btn_export.setObjectName("ghost")
+        self.btn_export = QPushButton("Exporter .txt"); self.btn_export.setObjectName("onGrid")
         self.btn_export.clicked.connect(self._export)
         for b in (self.btn_clear, self.btn_copy, self.btn_export):
             actions.addWidget(b)

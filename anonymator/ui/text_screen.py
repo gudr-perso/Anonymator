@@ -107,8 +107,8 @@ class TextScreen(QWidget, WorkerOwnerMixin):
         self.btn_apply = QPushButton("  Appliquer le masquage"); self.btn_apply.setObjectName("info")
         self.btn_apply.setIcon(icon("sparkle", "white"))
         self.btn_apply.clicked.connect(self.apply)
-        self.btn_copy = QPushButton("Copier"); self.btn_copy.setObjectName("ghost"); self.btn_copy.clicked.connect(self._copy)
-        self.btn_export = QPushButton("Exporter .txt"); self.btn_export.setObjectName("ghost"); self.btn_export.clicked.connect(self._export)
+        self.btn_copy = QPushButton("Copier"); self.btn_copy.setObjectName("onGrid"); self.btn_copy.clicked.connect(self._copy)
+        self.btn_export = QPushButton("Exporter .txt"); self.btn_export.setObjectName("onGrid"); self.btn_export.clicked.connect(self._export)
         actions.addWidget(self.btn_analyze); actions.addWidget(self.btn_apply)
         self.pseudo_switch = None
         self.pseudo_toggle = None
