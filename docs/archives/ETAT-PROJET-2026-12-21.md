@@ -1,5 +1,9 @@
 # Anonymator — État du projet & comment continuer
 
+> **Archivé le 2026-12-21**, à l'installation de la méthode CAP⁴. Il n'est plus tenu à jour. Son
+> contenu est reparti : état et reste à faire dans `docs/AVANCEMENT.md`, décisions, carte du code et
+> pièges dans `CLAUDE.md`, historique dans `docs/VERSIONS.md` et `docs/archives/VERSIONS-v*.md`.
+
 > Point de reprise unique. Lis ce fichier en premier quand tu rouvres le projet (y compris depuis un autre PC).
 > Dernière mise à jour : **2026-12-03**. Les anciens fichiers `handoff-*.md` sont rangés dans
 > [`docs/archives/`](archives/) : ce qu'ils contenaient d'encore utile est repris ici.

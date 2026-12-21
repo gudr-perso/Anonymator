@@ -4,3 +4,5 @@
 # « bash: $'\r': command not found » sur le runner.
 *.sh text eol=lf
 *.yml text eol=lf
+# Méthode CAP⁴ : les garde-fous s'exécutent, ils restent en LF.
+.claude/hooks/**    text eol=lf

@@ -1,0 +1,10 @@
+[
+  {
+    "paquet": "PySide6",
+    "cible": "6.12",
+    "date": "2026-12-03",
+    "raison": "avec PySide6/shiboken6 6.12.0, la suite de tests plante au hasard (segfault dans le ramasse-miettes pendant XlsxScanWorker), un lancement sur deux",
+    "attendre": "une version 6.12.x de PySide6 avec laquelle la suite passe à chaque lancement",
+    "source": "https://github.com/gudr-perso/Anonymator/pull/1"
+  }
+]
