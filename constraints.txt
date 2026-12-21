@@ -7,8 +7,8 @@
 # ramasse-miettes, SbkObject_tp_traverse, pendant openpyxl.load_workbook dans
 # le thread XlsxScanWorker) : environ un lancement sur deux.
 #
-# Versions reprises du relevé de docs/RELEASE.md (« Composants embarqués »
-# de la v0.8.0, reconduits en v0.8.1), plus rapidocr pour la v0.9.0.
+# Versions reprises du relevé « Composants embarqués » (docs/archives/VERSIONS-v0.8.md,
+# section 0.8.0, reconduits en v0.8.1), plus rapidocr pour la v0.9.0.
 # Avec cette pile, la suite passe à chaque lancement.
 
 gliner==0.2.28

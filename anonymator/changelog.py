@@ -1,7 +1,7 @@
 """Page « Nouveautés » de l'écran À propos : lecture de `nouveautes.md`.
 
 `nouveautes.md` est le journal des versions écrit pour l'utilisateur final
-(le détail technique reste dans docs/RELEASE.md). Il est livré dans l'exe
+(le détail technique reste dans docs/VERSIONS.md). Il est livré dans l'exe
 (datas du .spec) et lu localement : aucun accès réseau ni git.
 
 Module sans dépendance (stdlib seule) : `anonymator.release` s'en sert avant

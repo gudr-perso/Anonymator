@@ -45,3 +45,28 @@ anonymator/ui/assets/*.icns
 
 # Sorties d'audit de securite (rapport, temoins de test) : local uniquement
 .audit/
+
+# ─── Méthode CAP⁴ (fragment du kit v3.11.0) ──────────────────────────────────
+# Vérifier après chaque modification :
+#   git check-ignore docs/SECURITY.md              → doit renvoyer le chemin
+#   git check-ignore .claude/hooks/commit-gate.sh  → ne doit RIEN renvoyer
+# Un registre poussé par erreur ne se dépousse pas (le dépôt est public).
+
+# Garde-fous : versionnés. Le reste de .claude/ (worktrees, réglages locaux)
+# reste hors dépôt ; launch.json (config de lancement partagée) reste suivi.
+.claude/*
+!.claude/hooks/
+!.claude/settings.json
+!.claude/launch.json
+
+# Registre de sécurité et ses archives par version : locaux, jamais partagés.
+# Ici les archives vivent dans docs/archives/ (dossier déjà en usage), d'où le
+# motif. Les VERSIONS-vA.B.md du même dossier se versionnent.
+docs/SECURITY.md
+docs/archives/SECURITY-*.md
+
+# Copies de travail et conflits de synchronisation (pCloud).
+* - Copie.*
+*\[conflicted\]*
+*(conflicted)*
+*.bak

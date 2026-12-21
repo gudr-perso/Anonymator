@@ -7,7 +7,7 @@ Règles d'écriture :
 - une entrée par version diffusée, la plus récente en haut ;
 - trois à sept puces d'une phrase, sans jargon (pas de nom de module, de PR,
   de bibliothèque ni de format interne), sans nommer l'édition ;
-- le détail technique reste dans docs/RELEASE.md.
+- le détail technique reste dans docs/VERSIONS.md.
 
 « À venir » réunit ce qui partira avec la prochaine version : l'écran ne
 l'affiche pas. À la release, renommer ce titre en « vX.Y.Z — AAAA-MM-JJ »
